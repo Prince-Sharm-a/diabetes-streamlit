@@ -19,6 +19,7 @@ class Patient(Base):
     prediction = Column(String(10), nullable=False)
     probability = Column(Float, nullable=False)
     created_at = Column(DateTime, default=func.now())
+    doctor_id = Column(Integer, nullable=False)
 
     def __repr__(self):
         return f'<Patient {self.name} - Prediction: {self.prediction}>'
